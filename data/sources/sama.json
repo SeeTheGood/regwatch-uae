@@ -1,0 +1,31 @@
+{
+  "_note": "SYNTHETIC test data in Arabic. Not a real SAMA publication.",
+  "items": [
+    {
+      "doc_id": "SYN-SAMA-CIRC-2026-05",
+      "source": "SAMA",
+      "country": "SA",
+      "level": "host",
+      "language": "ar",
+      "title": "تعميم بشأن الإفصاح عن معدل النسبة السنوي في التمويل الاستهلاكي وحماية العملاء",
+      "published": "2026-12-03",
+      "effective_date": "2027-01-15",
+      "url": "https://example.org/synthetic/sama/circ-2026-05",
+      "articles": [
+        {
+          "ref": "البند 3",
+          "text": "يجب على البنوك الإفصاح عن معدل النسبة السنوي للتمويل الاستهلاكي قبل توقيع العقد.",
+          "en": "Banks must disclose the annual percentage rate of consumer finance before the contract is signed."
+        },
+        {
+          "ref": "البند 5",
+          "text": "يجب على البنوك منح عملاء التمويل الاستهلاكي فترة تراجع لا تقل عن عشرة أيام.",
+          "en": "Banks must give consumer finance customers a cooling-off period of at least ten days."
+        }
+      ],
+      "label": {
+        "relevant": true
+      }
+    }
+  ]
+}

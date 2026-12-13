@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RegWatch UAE · Review workspace</title>
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css?v=13" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">RegWatch UAE <span class="brand-sub">Designed for Emirates NBD · illustrative, not affiliated</span></div>
+    <nav class="nav" aria-label="Main">
+      <a href="#review" class="active" data-view="review" aria-current="page">Review queue</a>
+      <a href="#tasks" data-view="tasks">My tasks <span class="nav-count" id="nav-tasks"></span></a>
+      <a href="#gaps" data-view="gaps">Gaps <span class="nav-count" id="nav-gaps"></span></a>
+      <a href="#sources" data-view="sources">Sources</a>
+      <a href="#audit" data-view="audit">Audit trail</a>
+    </nav>
+    <div class="spacer"></div>
+    <div class="scan-meta" id="scan-meta">Not scanned yet</div>
+    <button type="button" class="btn-scan" id="run-btn">Scan now</button>
+    <div class="avatar" id="avatar" aria-label="Signed-in reviewer">CO</div>
+  </header>
+
+  <div class="banner" id="source-banner" role="status" hidden></div>
+
+  <section class="kpis" id="kpis" aria-label="Key figures" hidden>
+    <div class="kpi"><div class="kpi-label">Overdue</div><div class="kpi-value red" id="k-overdue">0</div><div class="kpi-sub">rules in force, not yet implemented</div></div>
+    <div class="kpi"><div class="kpi-label">Due in 90 days</div><div class="kpi-value amber" id="k-due">0</div><div class="kpi-sub" id="k-due-sub">nothing due soon</div></div>
+    <div class="kpi"><div class="kpi-label">Awaiting my review</div><div class="kpi-value" id="k-await">0</div><div class="kpi-sub" id="k-await-sub">0 low-confidence</div></div>
+    <div class="kpi kpi-link" id="kpi-tasks" role="link" tabindex="0" title="Open My tasks"><div class="kpi-label">Open tasks</div><div class="kpi-value" id="k-tasks">0</div><div class="kpi-sub" id="k-tasks-sub">0 with no owner</div></div>
+    <div class="kpi kpi-link" id="kpi-gaps" role="link" tabindex="0" title="Open Gaps"><div class="kpi-label">Gaps without owner</div><div class="kpi-value red" id="k-gaps">0</div><div class="kpi-sub">no internal policy covers it</div></div>
+  </section>
+
+  <main class="workspace" id="view-review">
+    <section class="queue" aria-label="Review queue">
+      <div class="queue-head">
+        <div class="queue-title">
+          <h1>Review queue</h1>
+          <span class="muted small">Sorted by urgency</span>
+        </div>
+        <label for="search" class="sr-only">Search regulations</label>
+        <input id="search" type="search" placeholder="Search title, regulator, article…" />
+        <div class="filters">
+          <button type="button" class="chip on" id="f-action" aria-pressed="true">Needs action</button>
+          <label class="sr-only" for="f-reg">Regulator</label>
+          <select id="f-reg"><option value="">All regulators</option></select>
+          <label class="sr-only" for="f-regime">Regime</label>
+          <select id="f-regime"><option value="">All regimes</option></select>
+          <label class="sr-only" for="f-level">Supervisory level</label>
+          <select id="f-level"><option value="">International · Home · Host</option><option>International</option><option>Home (UAE)</option><option>Host</option></select>
+        </div>
+      </div>
+      <ul class="queue-list" id="queue">
+        <li class="empty">Run a scan to load publications from CBUAE, SCA, DFSA, VARA and FATF.</li>
+      </ul>
+      <div class="mine" id="mine" hidden>
+        <div class="mine-head"><h2 id="mine-title">My tasks</h2><span class="nav-count dark" id="mine-count"></span></div>
+        <ul class="mine-list" id="mine-list"></ul>
+      </div>
+    </section>
+
+    <section class="detail" id="detail" aria-label="Selected regulation" aria-live="polite">
+      <div class="empty-detail">
+        <h2>Nothing selected</h2>
+        <p class="muted">Scan, then pick an item from the queue to review it.</p>
+      </div>
+    </section>
+  </main>
+
+  <main class="tasks-view" id="view-tasks" hidden>
+    <section class="panel" aria-label="My tasks">
+      <div class="queue-head">
+        <div class="queue-title">
+          <h1>My tasks</h1>
+          <span class="muted small" id="tasks-summary"></span>
+        </div>
+        <div class="filters">
+          <label for="t-search" class="sr-only">Search tasks</label>
+          <input id="t-search" class="tsearch" type="search" placeholder="Search task, regulator…" />
+          <button type="button" class="chip" id="t-mine" aria-pressed="false">Only mine</button>
+          <button type="button" class="chip" id="t-unassigned" aria-pressed="false">Unassigned only</button>
+          <button type="button" class="chip" id="t-soon" aria-pressed="false">Due in 30 days</button>
+          <label class="sr-only" for="t-owner">Owner</label>
+          <select id="t-owner"><option value="">All owners</option></select>
+          <label class="sr-only" for="t-reg">Regulator</label>
+          <select id="t-reg"><option value="">All regulators</option></select>
+          <label class="sr-only" for="t-prio">Priority</label>
+          <select id="t-prio"><option value="">All priorities</option><option>P1</option><option>P2</option><option>P3</option></select>
+        </div>
+      </div>
+      <div class="vbody" id="tasks-body"></div>
+    </section>
+  </main>
+
+  <main class="tasks-view" id="view-gaps" hidden>
+    <section class="panel" aria-label="Gaps">
+      <div class="queue-head">
+        <div class="queue-title">
+          <h1>Gaps</h1>
+          <span class="muted small" id="gaps-summary"></span>
+        </div>
+        <p class="muted small intro">Requirements with no internal policy, control or product feature (<b>no policy</b>), or only a weak agent match that a person must confirm (<b>weak match</b>).</p>
+        <div class="filters">
+          <label for="g-search" class="sr-only">Search gaps</label>
+          <input id="g-search" class="tsearch" type="search" placeholder="Search requirement, regulator…" />
+          <label class="sr-only" for="g-kind">Type</label>
+          <select id="g-kind"><option value="">No policy + weak match</option><option value="gap">No policy only</option><option value="weak">Weak match only</option></select>
+          <label class="sr-only" for="g-reg">Regulator</label>
+          <select id="g-reg"><option value="">All regulators</option></select>
+        </div>
+      </div>
+      <div class="vbody" id="gaps-body"></div>
+    </section>
+  </main>
+
+  <main class="tasks-view" id="view-sources" hidden>
+    <section class="panel" aria-label="Sources">
+      <div class="queue-head">
+        <div class="queue-title">
+          <h1>Sources</h1>
+          <span class="muted small" id="sources-summary"></span>
+        </div>
+        <p class="muted small intro">Regulators RegWatch monitors. A source that is down means silence, not "no new rules".</p>
+      </div>
+      <div class="vbody" id="sources-body"></div>
+    </section>
+  </main>
+
+  <main class="tasks-view" id="view-audit" hidden>
+    <section class="panel" aria-label="Audit trail">
+      <div class="queue-head">
+        <div class="queue-title">
+          <h1>Audit trail</h1>
+          <span class="small" id="audit-summary"></span>
+        </div>
+        <div class="filters">
+          <label for="a-search" class="sr-only">Search audit trail</label>
+          <input id="a-search" class="tsearch" type="search" placeholder="Search action, document, detail…" />
+          <label class="sr-only" for="a-actor">Actor</label>
+          <select id="a-actor"><option value="">All actors</option></select>
+          <label class="sr-only" for="a-reg">Regulator</label>
+          <select id="a-reg"><option value="">All regulators</option></select>
+        </div>
+      </div>
+      <div class="vbody" id="audit-body"></div>
+    </section>
+  </main>
+
+  <datalist id="owner-list"></datalist>
+
+  <footer class="foot"><span>RegWatch UAE · agents propose, a named person decides · every step is in the audit trail</span><span id="out-dir"></span></footer>
+
+  <script src="/static/app.js?v=12"></script>
+</body>
+</html>

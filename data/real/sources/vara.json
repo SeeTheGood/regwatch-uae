@@ -1,0 +1,31 @@
+{
+  "_note": "REAL excerpts, retrieved 2026-12-13 via Tavily from rulebooks.vara.ae (Compliance and Risk Management Rulebook, Rule III.G FATF Travel Rule). Label is illustrative: relevant only where the group carries out virtual-asset activity in Dubai.",
+  "items": [
+    {
+      "doc_id": "VARA-CRM-TRAVEL-RULE",
+      "source": "VARA",
+      "country": "DXB",
+      "level": "host",
+      "language": "en",
+      "title": "Compliance and Risk Management Rulebook, Part III.G: FATF Travel Rule",
+      "published": "2026-12-13",
+      "date_note": "Rulebook version date not shown on the extracted page; retrieval date used.",
+      "effective_date": null,
+      "url": "https://rulebooks.vara.ae/rulebook/g-fatf-travel-rule",
+      "articles": [
+        {
+          "ref": "Rule III.G.2",
+          "text": "Prior to initiating any transfer of Virtual Assets with an equivalent value exceeding AED 3,500, VASPs must obtain and hold required and accurate originator information and required beneficiary information, and make it available on request to VARA and/or other appropriate authorities."
+        },
+        {
+          "ref": "Rule III.G.6",
+          "text": "Prior to entering into any transaction with a counterparty VASP or virtual asset service provider in any other jurisdiction, VASPs must complete risk-based due diligence on such counterparty in order to mitigate AML/CFT risks."
+        }
+      ],
+      "label": {
+        "relevant": true,
+        "obligations": 2
+      }
+    }
+  ]
+}

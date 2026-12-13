@@ -1,0 +1,32 @@
+{
+  "_note": "SYNTHETIC test data in Arabic. Item 1 is a borderline case (agents disagree). Item 2 is deliberately malformed.",
+  "items": [
+    {
+      "doc_id": "SYN-SCA-DEC-2026-14",
+      "source": "SCA",
+      "country": "AE",
+      "level": "home",
+      "language": "ar",
+      "title": "قرار بشأن تسويق برامج ادخار الموظفين",
+      "published": "2026-12-02",
+      "effective_date": "2027-05-01",
+      "url": "https://example.org/synthetic/sca/dec-2026-14",
+      "articles": [
+        {
+          "ref": "البند 1",
+          "text": "يجب على مديري صناديق ادخار الموظفين مراجعة المواد التسويقية الموجهة إلى الموظفين.",
+          "en": "Managers of employee savings funds must review the marketing material aimed at employees."
+        }
+      ],
+      "label": {
+        "relevant": false
+      }
+    },
+    {
+      "doc_id": "SYN-SCA-BROKEN",
+      "source": "SCA",
+      "title": "Item with missing fields",
+      "articles": "not-a-list"
+    }
+  ]
+}

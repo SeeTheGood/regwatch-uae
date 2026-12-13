@@ -1,0 +1,31 @@
+{
+  "_note": "SYNTHETIC test data in Arabic, written for this prototype. Not a real CBUAE circular.",
+  "items": [
+    {
+      "doc_id": "SYN-CBUAE-CIR-2026-09",
+      "source": "CBUAE",
+      "country": "AE",
+      "level": "home",
+      "language": "ar",
+      "title": "تعميم بشأن سجل التعهيد ومزودي الخدمات من الأطراف الثالثة",
+      "published": "2026-12-01",
+      "effective_date": "2027-06-30",
+      "url": "https://example.org/synthetic/cbuae/cir-2026-09",
+      "articles": [
+        {
+          "ref": "المادة 4",
+          "text": "يجب على البنوك الاحتفاظ بسجل كامل لجميع ترتيبات التعهيد ومزودي الخدمات من الأطراف الثالثة. يجب تقديم السجل إلى المصرف المركزي سنوياً.",
+          "en": "Banks must keep a complete register of all outsourcing arrangements and third-party service providers. The register must be submitted to the Central Bank annually."
+        },
+        {
+          "ref": "المادة 9",
+          "text": "يجب على البنوك وضع استراتيجيات خروج لمزودي الخدمات الجوهريين في ترتيبات التعهيد.",
+          "en": "Banks must put in place exit strategies for material outsourcing service providers."
+        }
+      ],
+      "label": {
+        "relevant": true
+      }
+    }
+  ]
+}

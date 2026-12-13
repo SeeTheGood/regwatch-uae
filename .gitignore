@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Runtime output (logs, audit trail, tasks)
+out/
+
+# Secrets and local settings
+.env
+.DS_Store
+.idea/
+.vscode/

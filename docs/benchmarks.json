@@ -1,0 +1,64 @@
+{
+  "throughput": [
+    {
+      "docs": 50,
+      "seconds": 0.57,
+      "docs_per_s": 87.1,
+      "p50_ms_per_doc": 12.048,
+      "p95_ms_per_doc": 17.211,
+      "audit_records": 368
+    },
+    {
+      "docs": 200,
+      "seconds": 2.43,
+      "docs_per_s": 82.3,
+      "p50_ms_per_doc": 12.83,
+      "p95_ms_per_doc": 16.588,
+      "audit_records": 1468
+    },
+    {
+      "docs": 1000,
+      "seconds": 19.18,
+      "docs_per_s": 52.1,
+      "p50_ms_per_doc": 19.944,
+      "p95_ms_per_doc": 32.818,
+      "audit_records": 7336
+    }
+  ],
+  "watchers": [
+    {
+      "workers": 1,
+      "sources": 48,
+      "seconds": 2.422
+    },
+    {
+      "workers": 4,
+      "sources": 48,
+      "seconds": 0.608
+    },
+    {
+      "workers": 8,
+      "sources": 48,
+      "seconds": 0.306
+    },
+    {
+      "workers": 16,
+      "sources": 48,
+      "seconds": 0.156
+    }
+  ],
+  "retrieval": [
+    {
+      "policies": 10,
+      "p50_ms": 0.02
+    },
+    {
+      "policies": 100,
+      "p50_ms": 0.145
+    },
+    {
+      "policies": 1000,
+      "p50_ms": 2.867
+    }
+  ]
+}

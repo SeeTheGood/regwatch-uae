@@ -1,0 +1,25 @@
+{
+  "_note": "SYNTHETIC test data. Out of scope: applies to global systemically important banks only.",
+  "items": [
+    {
+      "doc_id": "SYN-BCBS-2026-077",
+      "source": "BCBS",
+      "country": "INTL",
+      "level": "intl",
+      "language": "en",
+      "title": "Supervisory expectations on climate scenario analysis (global systemically important banks only)",
+      "published": "2026-11-30",
+      "effective_date": "2027-12-31",
+      "url": "https://example.org/synthetic/bcbs/2026-077",
+      "articles": [
+        {
+          "ref": "Chapter 2",
+          "text": "Global systemically important banks must run an annual climate scenario analysis. Global systemically important banks only are in scope of these expectations."
+        }
+      ],
+      "label": {
+        "relevant": false
+      }
+    }
+  ]
+}

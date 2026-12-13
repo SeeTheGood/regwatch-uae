@@ -1,0 +1,29 @@
+{
+  "_note": "SYNTHETIC test data written for this prototype. Not a real CBUAE notice.",
+  "items": [
+    {
+      "doc_id": "SYN-CBUAE-CPN-2026-14",
+      "source": "CBUAE",
+      "country": "AE",
+      "level": "home",
+      "language": "en",
+      "title": "Notice on Key Facts Statements and disclosure records for retail customers",
+      "published": "2026-12-02",
+      "effective_date": "2027-02-01",
+      "url": "https://example.org/synthetic/cbuae/notice-2026-14",
+      "articles": [
+        {
+          "ref": "Para. 4",
+          "text": "Licensed financial institutions must provide a plain-language Key Facts Statement in English and Arabic for each retail product. The Key Facts Statement shall be acknowledged by the customer before the customer signs the contract."
+        },
+        {
+          "ref": "Para. 9",
+          "text": "Licensed financial institutions must keep records of each disclosure given to a customer for at least five years."
+        }
+      ],
+      "label": {
+        "relevant": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "_note": "Configured with simulate_failure=true in sources.json to demonstrate retries, alerts and the circuit breaker.",
+  "items": []
+}

@@ -1,0 +1,53 @@
+{
+  "_note": "SYNTHETIC test data. The same document appears twice: version 2 moves the effective date (amendment test).",
+  "items": [
+    {
+      "doc_id": "SYN-DFSA-NOTICE-2026-03",
+      "source": "DFSA",
+      "country": "DIFC",
+      "level": "host",
+      "language": "en",
+      "title": "Notice on financial promotions of complex products to retail clients",
+      "published": "2026-11-20",
+      "effective_date": "2027-04-01",
+      "url": "https://example.org/synthetic/dfsa/notice-2026-03",
+      "articles": [
+        {
+          "ref": "Para. 2.1",
+          "text": "Authorised Firms must include a prominent risk warning in every financial promotion about complex products such as derivatives."
+        },
+        {
+          "ref": "Para. 3.2",
+          "text": "Authorised Firms must have financial promotions reviewed in advance by the compliance function."
+        }
+      ],
+      "label": {
+        "relevant": true
+      }
+    },
+    {
+      "doc_id": "SYN-DFSA-NOTICE-2026-03",
+      "source": "DFSA",
+      "country": "DIFC",
+      "level": "host",
+      "language": "en",
+      "title": "Notice on financial promotions of complex products to retail clients",
+      "published": "2026-12-04",
+      "effective_date": "2027-07-01",
+      "url": "https://example.org/synthetic/dfsa/notice-2026-03-v2",
+      "articles": [
+        {
+          "ref": "Para. 2.1",
+          "text": "Authorised Firms must include a prominent risk warning in every financial promotion about complex products such as derivatives."
+        },
+        {
+          "ref": "Para. 3.2",
+          "text": "Authorised Firms must have financial promotions reviewed in advance by the compliance function."
+        }
+      ],
+      "label": {
+        "relevant": true
+      }
+    }
+  ]
+}

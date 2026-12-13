@@ -1,0 +1,75 @@
+[
+ {
+  "source_id": "cbuae",
+  "name": "CBUAE",
+  "country": "AE",
+  "level": "home",
+  "kind": "rss",
+  "path": "cbuae.json"
+ },
+ {
+  "source_id": "cbuae_ar",
+  "name": "CBUAE (Arabic)",
+  "country": "AE",
+  "level": "home",
+  "kind": "scrape",
+  "path": "cbuae_ar.json"
+ },
+ {
+  "source_id": "uaeleg",
+  "name": "UAE Legislation",
+  "country": "AE",
+  "level": "home",
+  "kind": "api",
+  "path": "uaelegislation.json"
+ },
+ {
+  "source_id": "sca",
+  "name": "SCA",
+  "country": "AE",
+  "level": "home",
+  "kind": "scrape",
+  "path": "sca.json"
+ },
+ {
+  "source_id": "bcbs",
+  "name": "BCBS",
+  "country": "INTL",
+  "level": "intl",
+  "kind": "rss",
+  "path": "bcbs.json"
+ },
+ {
+  "source_id": "dfsa",
+  "name": "DFSA",
+  "country": "DIFC",
+  "level": "host",
+  "kind": "rss",
+  "path": "dfsa.json"
+ },
+ {
+  "source_id": "vara",
+  "name": "VARA",
+  "country": "DXB",
+  "level": "host",
+  "kind": "scrape",
+  "path": "vara.json"
+ },
+ {
+  "source_id": "sama",
+  "name": "SAMA",
+  "country": "SA",
+  "level": "host",
+  "kind": "api",
+  "path": "sama.json"
+ },
+ {
+  "source_id": "cbe",
+  "name": "Central Bank of Egypt",
+  "country": "EG",
+  "level": "host",
+  "kind": "scrape",
+  "path": "cbe.json",
+  "simulate_failure": true
+ }
+]

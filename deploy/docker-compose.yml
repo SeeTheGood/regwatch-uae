@@ -1,0 +1,15 @@
+# Local or single-host deployment. Put an SSO reverse proxy in front before
+# exposing it beyond localhost (see README, Deployment).
+services:
+  regwatch-uae:
+    build: ..
+    image: regwatch-uae:latest
+    env_file: ../.env
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - regwatch-uae-out:/data/out
+    restart: unless-stopped
+
+volumes:
+  regwatch-uae-out:

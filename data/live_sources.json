@@ -1,0 +1,63 @@
+[
+ {
+  "source_id": "cbuae-live",
+  "name": "CBUAE",
+  "country": "AE",
+  "level": "home",
+  "kind": "tavily",
+  "domain": "rulebook.centralbank.ae",
+  "language": "en",
+  "query": "CBUAE regulation standards banks must new circular"
+ },
+ {
+  "source_id": "cbuae-ar-live",
+  "name": "CBUAE (Arabic)",
+  "country": "AE",
+  "level": "home",
+  "kind": "tavily",
+  "domain": "rulebook.centralbank.ae",
+  "language": "ar",
+  "query": "\u0627\u0644\u0645\u0635\u0631\u0641 \u0627\u0644\u0645\u0631\u0643\u0632\u064a \u062a\u0639\u0645\u064a\u0645 \u0646\u0638\u0627\u0645 \u0627\u0644\u0628\u0646\u0648\u0643 \u064a\u062c\u0628"
+ },
+ {
+  "source_id": "sca-live",
+  "name": "SCA",
+  "country": "AE",
+  "level": "home",
+  "kind": "tavily",
+  "domain": "sca.gov.ae",
+  "language": "en",
+  "query": "Capital Market Authority decision brokers licensed companies"
+ },
+ {
+  "source_id": "dfsa-live",
+  "name": "DFSA",
+  "country": "DIFC",
+  "level": "host",
+  "kind": "tavily",
+  "domain": "dfsa.ae",
+  "language": "en",
+  "query": "DFSA Authorised Firms must rulebook consultation"
+ },
+ {
+  "source_id": "vara-live",
+  "name": "VARA",
+  "country": "DXB",
+  "level": "host",
+  "kind": "tavily",
+  "domain": "vara.ae",
+  "language": "en",
+  "query": "VARA rulebook VASPs must virtual assets"
+ },
+ {
+  "source_id": "fatf-live",
+  "name": "FATF",
+  "country": "INTL",
+  "level": "intl",
+  "kind": "tavily",
+  "domain": "fatf-gafi.org",
+  "language": "en",
+  "query": "FATF recommendations financial institutions should payment transparency",
+  "time_range": "month"
+ }
+]

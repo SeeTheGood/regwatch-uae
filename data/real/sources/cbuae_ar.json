@@ -1,0 +1,33 @@
+{
+  "_note": "REAL excerpts in Arabic, retrieved 2026-12-13 via Tavily from rulebook.centralbank.ae (Outsourcing Regulation for Banks, Circular 14/2021). English renderings taken from the official English version of the same articles. Label is illustrative.",
+  "items": [
+    {
+      "doc_id": "CBUAE-OUTSOURCING-REG",
+      "source": "CBUAE",
+      "country": "AE",
+      "level": "home",
+      "language": "ar",
+      "title": "نظام التعهيد للبنوك · Outsourcing Regulation for Banks",
+      "published": "2021-07-15",
+      "date_note": "Effective from 15/7/2021 (C 14/2021), stated on the rulebook page; set as both dates.",
+      "effective_date": "2021-07-15",
+      "url": "https://rulebook.centralbank.ae/ar/rulebook/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D9%87%D9%8A%D8%AF-%D9%84%D9%84%D8%A8%D9%86%D9%88%D9%83",
+      "articles": [
+        {
+          "ref": "المادة 3-1",
+          "text": "يجب على البنوك الاحتفاظ بسجل شامل ومحدّث لكافة ترتيبات التعهيد، بما في ذلك ترتيبات التعهيد الخاصة بالأنشطة الجوهرية وغير الجوهرية، على مستوى البنك وحده وعلى مستوى المجموعة ككل.",
+          "en": "Banks must maintain a comprehensive and updated register of all Outsourcing arrangements, including both material and non-material Outsourcing arrangements, on a solo and group wide basis."
+        },
+        {
+          "ref": "المادة 6-1",
+          "text": "يجب على البنك التحقق من أن نظام السجلات الرئيس، الذي يحتوي على كافة البيانات السريّة، محتفظ به ومخزّن بصورة مستمرة داخل دولة الإمارات العربية المتحدة.",
+          "en": "Banks must ensure that the Master System of Record, which includes all Confidential Data, is continuously maintained and stored within the UAE."
+        }
+      ],
+      "label": {
+        "relevant": true,
+        "obligations": 2
+      }
+    }
+  ]
+}

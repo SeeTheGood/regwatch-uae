@@ -1,0 +1,86 @@
+{
+  "_note": "REAL excerpts, retrieved 2026-12-13 via Tavily from rulebook.centralbank.ae. Short verbatim excerpts only; full text at the URL. Arabic item has English renderings from the official English version for the offline reasoner. Relevance labels are illustrative, not compliance-validated.",
+  "items": [
+    {
+      "doc_id": "CBUAE-SME-CPR-2026",
+      "source": "CBUAE",
+      "country": "AE",
+      "level": "home",
+      "language": "en",
+      "title": "SME Customer Protection Regulation (Circular No. 2/2026), Article 3: Disclosure and Transparency",
+      "published": "2026-02-17",
+      "date_note": "Circular introduced 17 February 2026 (as reported by Lexis Middle East); effective date 13/9/2026 stated on the rulebook page.",
+      "effective_date": "2026-09-13",
+      "url": "https://rulebook.centralbank.ae/en/rulebook/article-3-disclosure-and-transparency",
+      "articles": [
+        {
+          "ref": "Art. 3.2",
+          "text": "Information disclosed to Customers in all communication channels must be available in both English and Arabic."
+        },
+        {
+          "ref": "Art. 3.4(a)(3)",
+          "text": "Provide the Customer with a Key Facts Statement prior to providing a Financial Product and/or Service. Prior to entering into the contract, the Customer must acknowledge receipt of a Key Facts Statement for the Financial Product and/or Service."
+        },
+        {
+          "ref": "Art. 3.11",
+          "text": "Where a contract includes a clause on annual automatic renewal, the Financial Institution must send a notice to the Customer at least thirty (30) calendar days before the renewal date."
+        }
+      ],
+      "label": {
+        "relevant": true,
+        "obligations": 3
+      }
+    },
+    {
+      "doc_id": "CBUAE-AI-GN-2026",
+      "source": "CBUAE",
+      "country": "AE",
+      "level": "home",
+      "language": "en",
+      "title": "Guidance Note on the Consumer Protection and Responsible Adoption and Use of Artificial Intelligence and Machine Learning by Licensed Financial Institutions",
+      "published": "2026-02-11",
+      "date_note": "Issue date 11/2/2026 stated on the rulebook page. Guidance note: no application date stated.",
+      "effective_date": null,
+      "url": "https://rulebook.centralbank.ae/en/rulebook/guidance-note-consumer-protection-and-responsible-adoption-and-use-artificial-intelligence",
+      "articles": [
+        {
+          "ref": "Third-party AI (c)",
+          "text": "Institutions should maintain an inventory of AI models, including those developed or hosted by third parties, and aim to ensure that third-party models adhere to the same standards of fairness, explainability and robustness as in-house models."
+        },
+        {
+          "ref": "Sec. 7(a)",
+          "text": "LFIs should ensure that AI and ML systems operate under meaningful human oversight and judgement, particularly for decisions that have significant implications for consumers and in respect of the ongoing selection of, determination as to third party providers of, deployment of and ongoing monitoring and general use of AI."
+        },
+        {
+          "ref": "Sec. 7(c)",
+          "text": "Consumers should be able to request human review or explanation of AI generated decisions, and alternative arrangements should be available where a customer does not wish to be subject to an AI decision."
+        }
+      ],
+      "label": {
+        "relevant": true,
+        "obligations": 3
+      }
+    },
+    {
+      "doc_id": "CBUAE-TAKAFUL-REG",
+      "source": "CBUAE",
+      "country": "AE",
+      "level": "home",
+      "language": "en",
+      "title": "Regulation Regarding Takaful Insurance, Article (2): Objective",
+      "published": "2026-12-13",
+      "date_note": "Issue date not shown on the extracted page; retrieval date used.",
+      "effective_date": null,
+      "url": "https://rulebook.centralbank.ae/en/rulebook/regulation-regarding-takaful-insurance",
+      "articles": [
+        {
+          "ref": "Art. 2",
+          "text": "The objective of this Regulation is to establish minimum requirements that Takaful Insurance Companies must comply with in relation to their Takaful Insurance activities and businesses, with a view to ensuring the soundness of the Companies and contributing to financial stability and Participants' protection."
+        }
+      ],
+      "label": {
+        "relevant": false
+      }
+    }
+  ]
+}

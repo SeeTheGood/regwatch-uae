@@ -1,0 +1,50 @@
+[
+ {
+  "source_id": "cbuae",
+  "name": "CBUAE",
+  "country": "AE",
+  "level": "home",
+  "kind": "file",
+  "path": "cbuae.json"
+ },
+ {
+  "source_id": "cbuae_ar",
+  "name": "CBUAE (Arabic)",
+  "country": "AE",
+  "level": "home",
+  "kind": "file",
+  "path": "cbuae_ar.json"
+ },
+ {
+  "source_id": "sca",
+  "name": "SCA",
+  "country": "AE",
+  "level": "home",
+  "kind": "file",
+  "path": "sca.json"
+ },
+ {
+  "source_id": "fatf",
+  "name": "FATF",
+  "country": "INTL",
+  "level": "intl",
+  "kind": "file",
+  "path": "fatf.json"
+ },
+ {
+  "source_id": "dfsa",
+  "name": "DFSA",
+  "country": "DIFC",
+  "level": "host",
+  "kind": "file",
+  "path": "dfsa.json"
+ },
+ {
+  "source_id": "vara",
+  "name": "VARA",
+  "country": "DXB",
+  "level": "host",
+  "kind": "file",
+  "path": "vara.json"
+ }
+]

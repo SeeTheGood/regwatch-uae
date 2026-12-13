@@ -1,0 +1,25 @@
+{
+  "_note": "SYNTHETIC test data. Not a real VARA publication.",
+  "items": [
+    {
+      "doc_id": "SYN-VARA-RB-2026-11",
+      "source": "VARA",
+      "country": "DXB",
+      "level": "host",
+      "language": "en",
+      "title": "Rulebook update on the travel rule for virtual asset transfers (AML/CFT)",
+      "published": "2026-12-04",
+      "effective_date": "2027-03-01",
+      "url": "https://example.org/synthetic/vara/rb-2026-11",
+      "articles": [
+        {
+          "ref": "Rule III.G.2",
+          "text": "VASPs must transmit originator and beneficiary information with every virtual asset transfer under the travel rule."
+        }
+      ],
+      "label": {
+        "relevant": true
+      }
+    }
+  ]
+}

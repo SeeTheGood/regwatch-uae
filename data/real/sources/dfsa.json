@@ -1,0 +1,31 @@
+{
+  "_note": "REAL excerpt, retrieved 2026-12-13 via Tavily from dfsa.ae (Dear SEO letter on fitness and propriety of employees). Label is illustrative (relevant to a DIFC branch).",
+  "items": [
+    {
+      "doc_id": "DFSA-LETTER-FIT-PROPER",
+      "source": "DFSA",
+      "country": "DIFC",
+      "level": "host",
+      "language": "en",
+      "title": "DFSA letter to Authorised Firms: fitness and propriety of employees",
+      "published": "2026-12-13",
+      "date_note": "No date shown in the extracted letter; retrieval date used.",
+      "effective_date": null,
+      "url": "https://www.dfsa.ae/download_file/4044/6914",
+      "articles": [
+        {
+          "ref": "DFSA Requirements (1)",
+          "text": "All Authorised Firms must ensure that their Employees are fit and proper, and competent and capable of performing their functions (GEN Rule 5.3.19(1))."
+        },
+        {
+          "ref": "DFSA Requirements (2)",
+          "text": "Authorised Firms must also have robust processes in place to vet and monitor their existing and prospective employees and to make sure they are fit and proper."
+        }
+      ],
+      "label": {
+        "relevant": true,
+        "obligations": 2
+      }
+    }
+  ]
+}

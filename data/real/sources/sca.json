@@ -1,0 +1,26 @@
+{
+  "_note": "REAL excerpt, retrieved 2026-12-13 via Tavily from sca.gov.ae (news item; the SCA now operates as the Capital Market Authority). Investor message, no obligation for the bank. Label is illustrative.",
+  "items": [
+    {
+      "doc_id": "SCA-NEWS-VA-LICENSING-2023",
+      "source": "SCA",
+      "country": "AE",
+      "level": "home",
+      "language": "en",
+      "title": "The Securities and Commodities Authority (SCA) receives applications for licensing companies intending to provide virtual asset services",
+      "published": "2023-07-18",
+      "date_note": "Date taken from the page URL (18/7/2023).",
+      "effective_date": null,
+      "url": "https://www.sca.gov.ae/en/media-center/news/18/7/2023/sca-receives-applications-for-licensing-companies-intending-to-provide-virtual-asset-services.aspx",
+      "articles": [
+        {
+          "ref": "News",
+          "text": "The SCA also calls upon all investors not to deal with any company that provides Virtual Assets services before ensuring that it has the necessary licenses and approvals, in order to protect their investments and not expose them to any risks arising out of dealing with unlicensed companies."
+        }
+      ],
+      "label": {
+        "relevant": false
+      }
+    }
+  ]
+}

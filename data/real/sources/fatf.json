@@ -1,0 +1,31 @@
+{
+  "_note": "REAL excerpts, retrieved 2026-12-13 via Tavily from fatf-gafi.org (Explanatory note for revised Recommendation 16 on payment transparency, adopted June 2025). Label is illustrative.",
+  "items": [
+    {
+      "doc_id": "FATF-R16-2025",
+      "source": "FATF",
+      "country": "INTL",
+      "level": "intl",
+      "language": "en",
+      "title": "Revised Recommendation 16 on Payment Transparency: explanatory note",
+      "published": "2025-06-18",
+      "date_note": "Revision agreed at the June 2025 Plenary (18 June 2025). FATF expects countries to be ready to implement the changes by the end of 2030; set as the application date.",
+      "effective_date": "2030-12-31",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Explanatory%20Note%20for%20Revised%20R.16.pdf.coredownload.pdf",
+      "articles": [
+        {
+          "ref": "INR.16 (alignment, a)",
+          "text": "the beneficiary financial institution should, for each transaction, check the extent to which the name and account number of the beneficiary in the payment message aligns with the information held by the beneficiary financial institution; or"
+        },
+        {
+          "ref": "INR.16 para. 10",
+          "text": "Such information need not be verified for accuracy, unless there is a suspicion of money laundering or terrorist financing, in which case, the financial institution should verify the information pertaining to its customer."
+        }
+      ],
+      "label": {
+        "relevant": true,
+        "obligations": 2
+      }
+    }
+  ]
+}
